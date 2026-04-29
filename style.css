@@ -28,6 +28,7 @@ section {
   position: relative;
 }
 
+/*
 .hero::before,
 .hero::after {
   content: "";
@@ -48,7 +49,7 @@ section {
   right: -120px;
   border-radius: 100% 0 0 100%;
 }
-
+*/
 .hero-text {
   text-align: center;
   z-index: 2;
