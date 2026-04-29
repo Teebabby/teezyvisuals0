@@ -1,0 +1,199 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Inter", sans-serif;
+  background: #fffdd0;
+  color: #111;
+  overflow-x: hidden;
+}
+
+section {
+  min-height: 100vh;
+  width: 100%;
+  padding: 60px 8%;
+}
+
+/* HERO */
+.hero {
+  background: #f8f6df;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+
+  width: clamp(150px, 30vw, 350px);
+  height: clamp(150px, 30vw, 350px);
+
+  background: #4a54ff;
+}
+
+.hero::before {
+  left: -120px;
+  border-radius: 0 100% 100% 0;
+}
+
+.hero::after {
+  right: -120px;
+  border-radius: 100% 0 0 100%;
+}
+
+.hero-text {
+  text-align: center;
+  z-index: 2;
+}
+
+.hero-text h1 {
+  font-family: "Anton";
+  font-size: 10vw;
+  line-height: 0.9;
+  color: #4a54ff;
+}
+
+.hero-text h2 {
+  font-family: "Anton";
+  font-size: 5vw;
+  line-height: 0.9;
+  color: #4a54ff;
+}
+
+.hero-text p {
+  letter-spacing: 4px;
+  font-size: 20px;
+  font-weight: 800;
+  font-family: "Anton";
+}
+
+/* ABOUT */
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.about img {
+  max-width: 100%;
+  height: auto;
+  display: block; /* Removes bottom spacing/gaps */
+}
+
+.about h2 {
+  color: #4a54ff;
+  font-family: "Anton";
+  font-size: 5rem;
+  display: flex;
+  text-align: start;
+}
+.about h3 {
+  color: #4a54ff;
+  font-family: "Anton";
+  font-size: 3rem;
+  display: flex;
+  text-align: start;
+}
+
+.about i{
+    color: #4A54FF;
+    margin-right: 8px;
+}
+
+/* BLUE TITLE SLIDES */
+.title-slide {
+  background: #4a54ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.title-slide h2 {
+  font-family: "Anton";
+  color: white;
+  font-size: 7rem;
+  line-height: 0.9;
+}
+
+/* PROJECT LAYOUT */
+.project-section {
+  display: grid;
+  grid-template-columns: 30% 70%;
+  gap: 40px;
+  align-items: start;
+}
+
+.project-info h3 {
+  font-family: "Anton";
+  color: #000080;
+  font-size: 2rem;
+}
+
+.project-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.project-gallery img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* FOOTER */
+.footer {
+  background: #f8f6df;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 10px;
+  min-height: 30vh;
+}
+
+.footer h2 {
+  font-family: "Anton";
+  color: #4a54ff;
+  font-size: 2rem;
+}
+
+
+
+/* animation */
+.fade-up {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: 1s;
+}
+
+.fade-up.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .about,
+  .project-section {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-text h1,
+  .title-slide h2 {
+    font-size: 4rem;
+  }
+
+  .project-gallery {
+    grid-template-columns: 1fr;
+  }
+}
